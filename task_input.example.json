@@ -1,0 +1,10 @@
+{
+  "kitchen": [
+    {"task": "sink", "weight": 3},
+    {"task": "countertop", "weight": 5}
+  ],
+  "bathroom": [
+    {"task": "bathtub", "weight": 2},
+    {"task": "toilet", "weight": 5}
+  ]
+}
